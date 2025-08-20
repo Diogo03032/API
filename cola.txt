@@ -1,0 +1,17 @@
+npm init -y
+npm i 
+npm i expess
+npm i cors
+npm i typescript
+npx tsc -init
+npm i typescript
+npx tsc -init
+npm i --save-dev typescript @types/express @types/node @types/cors ts-node-dev
+npm run dev
+
+INDEX.TS
+"module": "commonjs",                           
+"rootDir": "./src",
+
+PACKAGE.JSON
+"dev": "npx ts-node-dev src/index"
