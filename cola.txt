@@ -15,3 +15,22 @@ INDEX.TS
 
 PACKAGE.JSON
 "dev": "npx ts-node-dev src/index"
+compileroptions":{
+
+        "target": "es2016",
+        "module": commonis",
+        ""rootDir": "./Src",
+        "typeRoots":[
+            "./types",
+            "./node_modules/@types"
+        ],
+        "sourceMap": true,
+        "outDir": "./build" ,
+        "removeComments": true ,
+        "esModuleInterop": true.
+        "forceconsistentCasingInFileNames": true,
+        "strict": true,
+        "noImplicitAny": true,
+        "skipLibcheck": true 
+
+    }
