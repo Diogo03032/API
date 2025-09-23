@@ -11,6 +11,8 @@ npx tsc -init
 npm i --save-dev typescript @types/express @types/node @types/cors ts-node-dev
 npm run dev
 
+npm i knex @types/knex dotenv @types/dotenv
+
 INDEX.TS
 "module": "commonjs",                           
 "rootDir": "./src",
@@ -36,4 +38,5 @@ compileroptions":{
         "skipLibcheck": true 
 
     }
+
 
