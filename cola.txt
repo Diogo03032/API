@@ -1,3 +1,5 @@
+git clone https://github.com/FlavioAAMotta/didatico.git
+
 npm init -y
 npm i 
 npm i expess
@@ -34,3 +36,4 @@ compileroptions":{
         "skipLibcheck": true 
 
     }
+
